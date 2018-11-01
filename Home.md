@@ -15,4 +15,4 @@ Explicit Congestion Notification (ECN) is an extension to the TCP packet as defi
 * Find the difference in the state diagrams and how to start the implementation
 ## Week4
 * Read the ECN implementation part in ns-3 in the socket based code in ns-3
-* How to make respective changes to implement ECN+ in ECN code 
+* How to make respective changes to implement ECN+ in ns-3 code 
