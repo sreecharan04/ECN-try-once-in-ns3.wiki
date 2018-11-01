@@ -2,7 +2,7 @@ Welcome to the ECN-try-once-in-ns3 wiki!
 ### What is ECN?
 Explicit Congestion Notification (ECN) is an extension to the TCP packet as defined in RFC 3168.It allows end-to-end notification of network congestion without dropping packets and reduces the delay of packets and saves the retransmission time.<br> When ECN is negotiated, an ECN-aware router may set a mark in the IP header instead of dropping a packet in order to signal impending congestion. The receiver of the packet echoes the congestion indication to the sender, which reduces its transmission rate as if it detected a dropped packet.
 ### What is ECN+?
-In ECN doenot allow TCP SYN/ACK packets to be ECN-Capable.RFC 3168 specifies setting the ECN-Capable codepoint on TCP data packets, but not on TCP SYN and SYN/ACK packets.However, because of the high cost to the TCP transfer of having a SYN/ACK packet dropped, with the resulting retransmission timeout, the use of ECN for the SYN/ACK came into existance.This is called ECN+.0
+In ECN doenot allow TCP SYN/ACK packets to be ECN-Capable.RFC 3168 specifies setting the ECN-Capable codepoint on TCP data packets, but not on TCP SYN and SYN/ACK packets.However, because of the high cost to the TCP transfer of having a SYN/ACK packet dropped, with the resulting retransmission timeout, the use of ECN for the SYN/ACK came into existance.This is called ECN+.
 # Progress:<br>
 ## Week1
 * Create the wiki page
