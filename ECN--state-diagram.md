@@ -1,1 +1,1 @@
-## Picture of ECN+ state diagram
+## Picture of ECN state diagram
