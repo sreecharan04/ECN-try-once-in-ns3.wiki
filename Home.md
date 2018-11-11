@@ -11,8 +11,8 @@ In ECN, during negotiation, the ECN capability of the server and receiver are ve
 * Install ubuntu and ns-3 in our laptop 
 * Faced problems while installing and rectifying it
 ## Week3
-* Draw the state diagrams of ECN and ECN+ 
-* Find the difference in the state diagrams and how to start the implementation
+* Draw the flow diagrams of ECN and ECN+ 
+* Find the differences in the flow diagrams and how to start with the implementation
 ## Week4
-* Read the ECN implementation part in ns-3 in the socket based code in ns-3
-* How to make respective changes to implement ECN+ in ns-3 code 
+* Go through the ECN implementation in ns-3 and see how the ECN state transitions happen. 
+* Identify where to make changes and start implementing changes in the original code.
