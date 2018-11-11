@@ -6,4 +6,5 @@
  * CWR: the Congestion Window Reduced flag; and
  * ECE: the ECN-Echo flag.
 
-## Picture of ECN state diagram
+## Flow diagram for ECN negotiation:
+ 
