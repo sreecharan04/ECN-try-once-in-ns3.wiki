@@ -11,6 +11,13 @@ In ECN, during negotiation, the ECN capability of the server and receiver are ve
 5.	The main addition in ECN+ is the addition of ECN capability to SYN/ACK Packets also.
 ###Differences between ECN and ECN+/TryOnce
 ECN specification enables congested routers to mark TCP data packets during congestion but not control packets because ECN capability of the end points is negotiated during the 3-way handshake in TCP. But, when the connections are short-lived, and the congestion affects the control packets, re-transmission of syn/ack packets can be a huge disadvantage. Hence, in ECN+, we start marking the syn/ack packet as ect if the initiator is ecn-enabled because the drop of control packet can be avoided, and congestion can be detected even for the control packets. In ECN+/Try Once, if our syn/ack packet experiences congestion or is dropped, we reduce the initial congestion window on the responder side to 1 segment and re-transmit the syn/ack packet with not-ect before establishing the connection.
+###Why not set ect in TCP SYN and why TCP SYN-ACK?
+1.	There is no guarantee that the other endpoint is ECN-capable, or that it would be able to understand and react if the ECN/CE bits were set by a congested router.
+2.	The ECT field in TCP SYN packets may be misused by malicious clients to congest the web server’s listen queue by sending a large number of TCP SYN packets. By setting the ECT bit in TCP SYN packet’s headers, a malicious client would be able to easily inject a large number of TCP SYN packets through a potentially congested ECN-enabled router.
+But,when the web server receives a TCP SYN packet with the ECN-Echo bit set,
+1.	It indicates that the client is ECN-capable. Hence, if the server is also ECN-capable, there are no obstacles to immediately applying ECN, and setting the ECT bit in the SYN ACK packet.
+2.	Setting the ECT bit in SYN ACK packets does not raise novel security vulnerabilities.
+Hence,ECT bit is set in the IP headers of TCP SYN-ACK packets and not TCP SYN packet.
 
 # Progress:<br>
 ## Week1
