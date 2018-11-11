@@ -4,6 +4,6 @@
 * ECT: either one of the two ECN-Capable Transport codepoints.
 ##### The ECN flags in the TCP header:
  * CWR: the Congestion Window Reduced flag; and
- * CE: the ECN-Echo flag.
+ * ECE: the ECN-Echo flag.
 
 ## Picture of ECN state diagram
